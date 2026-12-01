@@ -3,7 +3,7 @@
 A three-page Power BI report that answers one question for a supply chain manager:
 **which suppliers, carriers and routes cost us the most, and where are quality or stock at risk?**
 
-![Overview page](images/overview.png)
+![Overview page](images\overview.png)
 
 **Tools:** Power BI Desktop · Power Query · DAX · Star-schema data modelling
 
