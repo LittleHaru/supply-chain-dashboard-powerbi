@@ -3,7 +3,7 @@
 A three-page Power BI report that answers one question for a supply chain manager:
 **which suppliers, carriers and routes cost us the most, and where are quality or stock at risk?**
 
-![Overview page](images\overview.png)
+![Overview page](Images/overview.png)
 
 **Tools:** Power BI Desktop · Power Query · DAX · Star-schema data modelling
 
@@ -42,9 +42,9 @@ A three-page Power BI report that answers one question for a supply chain manage
 | 3. Suppliers & stock | Which suppliers and SKUs need attention? | Supplier scorecard, low-stock table |
 | SKU detail (drill-through) | What is going on with one product? | Right-click any SKU → Drill through |
 
-![Shipping page](images/shipping.png)
-![Suppliers page](images/suppliers.png)
-![SKU drill-through](images/sku-detail.png)
+![Shipping page](Images/shipping.png)
+![Suppliers page](Images/suppliers.png)
+![SKU drill-through](Images/sku-detail.png)
 
 ---
 
@@ -67,7 +67,7 @@ A three-page Power BI report that answers one question for a supply chain manage
 
 Star schema: one fact table (`fact_SKUSupply`, one row per SKU) and six dimension tables, with one-to-many, single-direction relationships.
 
-![Data model](images/model.png)
+![Data model](Images/model.png)
 
 | Table | Rows | Contents |
 | --- | --- | --- |
@@ -115,23 +115,23 @@ Every KPI card was reconciled to totals calculated directly from the CSV (e.g. r
 
 ## How to open
 
-1. Download `supply-chain-dashboard.pbix`
+1. Download `SKU.pbix`
 2. Open it in [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free, Windows)
-3. If prompted, point the data source to `data/supply_chain_data.csv`
+3. If prompted, point the data source to `Data/supply_chain_data.csv`
 
 ## Repository structure
 
 ```
 ├── README.md
-├── supply-chain-dashboard.pbix
-├── data/
+├── SKU.pbix
+├── Data/
 │   └── supply_chain_data.csv
-└── images/
-    ├── 01-overview.png
-    ├── 02-shipping.png
-    ├── 03-suppliers.png
-    ├── 04-sku-detail.png
-    └── 05-model.png
+└── Images/
+    ├── overview.png
+    ├── shipping.png
+    ├── suppliers.png
+    ├── sku-detail.png
+    └── model.png
 ```
 
 ---
