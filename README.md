@@ -3,7 +3,7 @@
 A three-page Power BI report that answers one question for a supply chain manager:
 **which suppliers, carriers and routes cost us the most, and where are quality or stock at risk?**
 
-![Overview page](images/01-overview.png)
+![Overview page](images/overview.png)
 
 **Tools:** Power BI Desktop · Power Query · DAX · Star-schema data modelling
 
@@ -42,9 +42,9 @@ A three-page Power BI report that answers one question for a supply chain manage
 | 3. Suppliers & stock | Which suppliers and SKUs need attention? | Supplier scorecard, low-stock table |
 | SKU detail (drill-through) | What is going on with one product? | Right-click any SKU → Drill through |
 
-![Shipping page](images/02-shipping.png)
-![Suppliers page](images/03-suppliers.png)
-![SKU drill-through](images/04-sku-detail.png)
+![Shipping page](images/shipping.png)
+![Suppliers page](images/suppliers.png)
+![SKU drill-through](images/sku-detail.png)
 
 ---
 
@@ -67,7 +67,7 @@ A three-page Power BI report that answers one question for a supply chain manage
 
 Star schema: one fact table (`fact_SKUSupply`, one row per SKU) and six dimension tables, with one-to-many, single-direction relationships.
 
-![Data model](images/05-model.png)
+![Data model](images/model.png)
 
 | Table | Rows | Contents |
 | --- | --- | --- |
@@ -137,4 +137,5 @@ Every KPI card was reconciled to totals calculated directly from the CSV (e.g. r
 ---
 
 **Author:** Brandon How Jun Kai · Bachelor of Computer Science (Hons) in AI, Taylor's University
-<!-- Add your LinkedIn and email here -->
+www.linkedin.com/in/brandon-how-jun-kai-173754149
+
